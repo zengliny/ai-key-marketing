@@ -1,0 +1,25 @@
+{
+  "name": "ai-key-marketing",
+  "version": "1.0.0",
+  "description": "AI-Key 多业务获客系统 - 基于 Cloudflare Workers",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": [
+    "marketing",
+    "cloudflare-workers",
+    "lead-generation",
+    "feishu"
+  ],
+  "author": "AI-Key Team",
+  "license": "MIT",
+  "dependencies": {
+    "itty-router": "^4.0.27"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
